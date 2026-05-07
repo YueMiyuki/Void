@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "void-build",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-05-07",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "VOID_KV",
+      "id": "8523804215794eb39e23d3a5be79684f"
+    }
+  ],
+  "observability": {
+    "enabled": false
+  }
+}
